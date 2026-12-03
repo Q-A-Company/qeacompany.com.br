@@ -6,6 +6,9 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  async rewrites() {
+    return [{ source: '/links', destination: '/links/index.html' }]
+  },
 }
 
 export default nextConfig
